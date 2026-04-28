@@ -1,0 +1,16 @@
+7-Segment (Common Anode):
+  PC3 (Pin 26) → Segment A
+  PC5 (Pin 28) → Segment B
+  PC2 (Pin 25) → Segment C
+  PB6 (Pin 9)  → Segment D
+  PC4 (Pin 27) → Segment E
+  PC0 (Pin 23) → Segment F
+  PC1 (Pin 24) → Segment G
+  Common → VCC
+
+Keypad 4x4:
+  Rows: PD0, PD1, PD2, PD3
+  Cols: PD4, PD5, PD6, PB1
+
+IR Sensor:
+  PB0 (Pin 14) - HIGH = Start counting
